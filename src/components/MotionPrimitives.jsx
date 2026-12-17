@@ -56,7 +56,7 @@ export function ParallaxImage({
         className="parallax-inner"
         style={{ y, scale: 1.08 }}
       >
-        <img src={src} alt={alt} loading="lazy" />
+        <img src={src} alt={alt} loading="lazy" decoding="async" />
       </motion.div>
     </motion.div>
   );

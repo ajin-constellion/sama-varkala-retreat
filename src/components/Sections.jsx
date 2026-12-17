@@ -270,6 +270,8 @@ export function BottomCtaSection({ onReserveClick }) {
         <img
           src={MEDIA.ctaPoster}
           alt="Sama Varkala Retreat illuminated at night above the Arabian Sea"
+          loading="lazy"
+          decoding="async"
           style={{ width: '100%', height: '100%', objectFit: 'cover' }}
         />
       </motion.div>

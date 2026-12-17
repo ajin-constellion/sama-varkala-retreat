@@ -84,6 +84,9 @@ function HeroSlide({ slide, index, totalSlides, scrollYProgress, isActive }) {
           src={slide.image}
           alt={slide.headline}
           className="hero-slide-img"
+          loading={index === 0 ? 'eager' : 'lazy'}
+          fetchPriority={index === 0 ? 'high' : 'auto'}
+          decoding="async"
         />
         {slide.video && (
           <video
